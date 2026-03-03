@@ -1,0 +1,78 @@
+.app {
+  display: flex;
+  font-family: Arial;
+}
+
+.sidebar {
+  width: 220px;
+  background: #2c3e50;
+  color: white;
+  padding: 20px;
+  height: 100vh;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  padding: 10px 0;
+  cursor: pointer;
+}
+
+.main {
+  flex: 1;
+  padding: 20px;
+  background: #f5f6fa;
+}
+
+.cards {
+  display: flex;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.card {
+  padding: 15px;
+  color: white;
+  border-radius: 8px;
+  flex: 1;
+}
+
+.blue {
+  background: #3498db;
+}
+.green {
+  background: #2ecc71;
+}
+.orange {
+  background: #f39c12;
+}
+.red {
+  background: #e74c3c;
+}
+
+.charts {
+  display: flex;
+  gap: 20px;
+}
+
+.chartBox {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  width: 400px;
+}
+
+table {
+  width: 100%;
+  background: white;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
